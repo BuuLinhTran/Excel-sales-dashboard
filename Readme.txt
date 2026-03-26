@@ -1,5 +1,5 @@
 Summary:
-Here, we used Excel Power Query, graph and dashboard to help Kevin cookies company analyze sales trend during the 2017-2020 period.
+Here, I used Excel Power Query, graph and dashboard to help Kevin cookies company analyze sales trend during the 2017-2020 period.
 
 Folder and files:
 1. Folder [Raw_data]: Contain messy data from 2017 to 2020
